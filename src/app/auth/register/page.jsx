@@ -122,7 +122,7 @@ function RegisterPage() {
           </span>
         )}
 
-        <button className="w-full bg-blue-500 text-white p-3 rounded-lg mt-2">
+        <button className="w-full bg-blue-500 hover:bg-blue-400 text-white p-3 rounded-lg mt-2 cursor-pointer">
           Register
         </button>
       </form>
