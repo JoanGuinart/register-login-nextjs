@@ -27,11 +27,9 @@ function RegisterPage() {
       },
     });
     const resJSON = await res.json();
-    console.log(resJSON);
 
     if (res.ok) {
-      // router.push("/auth/login");
-      alert("Registration successful! Please log in.");
+      router.push("/auth/login");
     }
   });
 
